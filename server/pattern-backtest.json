@@ -1,0 +1,145 @@
+{
+  "generatedAt": "2026-12-15T12:40:37.216Z",
+  "days": 90,
+  "from": "2026-09-16T12:34:00.000Z",
+  "to": "2026-12-15T12:32:00.000Z",
+  "warmupDays": 14,
+  "feeBps": 10,
+  "stake": 25,
+  "bandwidth": 1,
+  "minNeff": 25,
+  "minEdge": 0.05,
+  "checkpoints": "15m nach 10 Minuten, 1h nach 40 Minuten. Nur frühere, bereits geschlossene Fenster.",
+  "note": "Walk-forward auf Binance-1-Minuten-Kerzen, nur uhrzeit-ausgerichtete Fenster. Die ersten 14 Tage sind nur Bibliothek. h=1, N_eff≥25, Edge≥5 Cent, Band 3, 60 Treffer, höchstens 400 DTW-Kandidaten nach Volatilität und Abstand zum Open. Diese Grenzen standen vor dem Lauf fest und wurden nicht am Testzeitraum angepasst. Einstieg zu festem Preis (dieselbe Ask für Auf und Ab), weil historische Polymarket-Bücher fehlen. Gebühr 10 bp auf den Einsatz. Abrechnung: Binance-Schluss über Open = Auf, sonst Ab. Kein Look-ahead. Kalibrierung über alle bewerteten Fenster, nicht nur die Trades. Der Papiergewinn gilt nur, wenn der Kontrakt nach dem bereits gelaufenen Move noch zum Festpreis zu haben ist. Die Vergleichszeile handelt jedes Fenster in Richtung dieser Bewegung, ohne N_eff und ohne Edge.",
+  "calibration": [
+    {
+      "from": 0,
+      "to": 0.4,
+      "n": 18173,
+      "predicted": 0.20135146747629534,
+      "realized": 0.20106751774610687
+    },
+    {
+      "from": 0.4,
+      "to": 0.45,
+      "n": 2626,
+      "predicted": 0.4248469615039923,
+      "realized": 0.3926123381568926
+    },
+    {
+      "from": 0.45,
+      "to": 0.5,
+      "n": 2712,
+      "predicted": 0.47475226303167267,
+      "realized": 0.4752949852507375
+    },
+    {
+      "from": 0.5,
+      "to": 0.55,
+      "n": 2739,
+      "predicted": 0.5251963041278553,
+      "realized": 0.5239138371668492
+    },
+    {
+      "from": 0.55,
+      "to": 0.6,
+      "n": 2657,
+      "predicted": 0.5748690568614386,
+      "realized": 0.5818592397440723
+    },
+    {
+      "from": 0.6,
+      "to": 0.65,
+      "n": 2468,
+      "predicted": 0.6248640344916564,
+      "realized": 0.6410048622366289
+    },
+    {
+      "from": 0.65,
+      "to": 1,
+      "n": 14206,
+      "predicted": 0.8201896797868582,
+      "realized": 0.7977615092214557
+    }
+  ],
+  "runs": [
+    {
+      "entry": 0.5,
+      "trades": 11041,
+      "wins": 8847,
+      "hitRate": 0.8012861153880989,
+      "pnl": 166048.97500003365,
+      "fees": 276.0250000000228,
+      "byWindow": [
+        {
+          "window": "15m",
+          "trades": 11041,
+          "wins": 8847,
+          "pnl": 166048.97500003365
+        },
+        {
+          "window": "1h",
+          "trades": 0,
+          "wins": 0,
+          "pnl": 0
+        }
+      ]
+    },
+    {
+      "entry": 0.55,
+      "trades": 9311,
+      "wins": 7782,
+      "hitRate": 0.8357856299001182,
+      "pnl": 120719.49772728719,
+      "fees": 232.7750000000358,
+      "byWindow": [
+        {
+          "window": "15m",
+          "trades": 9311,
+          "wins": 7782,
+          "pnl": 120719.49772728719
+        },
+        {
+          "window": "1h",
+          "trades": 0,
+          "wins": 0,
+          "pnl": 0
+        }
+      ]
+    }
+  ],
+  "baseline": [
+    {
+      "window": "15m",
+      "entry": 0.5,
+      "trades": 36475,
+      "wins": 29501,
+      "hitRate": 0.8088005483207676,
+      "pnl": 562263.125000068
+    },
+    {
+      "window": "15m",
+      "entry": 0.55,
+      "trades": 36475,
+      "wins": 29501,
+      "hitRate": 0.8088005483207676,
+      "pnl": 428167.67045455717
+    },
+    {
+      "window": "1h",
+      "entry": 0.5,
+      "trades": 9115,
+      "wins": 7529,
+      "hitRate": 0.8260010970927043,
+      "pnl": 148347.12499999537
+    },
+    {
+      "window": "1h",
+      "entry": 0.55,
+      "trades": 9115,
+      "wins": 7529,
+      "hitRate": 0.8260010970927043,
+      "pnl": 114124.3977272763
+    }
+  ]
+}
